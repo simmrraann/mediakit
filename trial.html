@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simran | AI & Student Lifestyle Creator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- GENERAL STYLES --- */
+        :root {
+            --primary-blue: #0095F6; /* The Instagram/Messenger Blue */
+            --highlight-blue: #3FA9F5; /* A bit lighter for text highlights */
+            --sparkle-yellow: #FFD700;
+            --dark-text: #1a1a1a;
+            --light-text: #666666;
+            --bg-color: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--dark-text);
+            line-height: 1.6;
+        }
+
+        /* --- LAYOUT UTILITIES --- */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .section {
+            margin-bottom: 60px;
+        }
+
+        /* --- HERO SECTION --- */
+        header {
+            text-align: center;
+            padding-top: 60px;
+            padding-bottom: 40px;
+        }
+
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--primary-blue);
+            margin-bottom: 20px;
+            /* Placeholder for your image - replace URL in HTML */
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            color: var(--light-text);
+            margin-bottom: 15px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #f0f8ff;
+            color: var(--primary-blue);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            border: 1px solid var(--primary-blue);
+        }
+
+        /* The "Highlighter" Text Effect */
+        .highlight {
+            background: linear-gradient(120deg, transparent 0%, transparent 40%, #bae1ff 40%, #bae1ff 100%);
+            padding: 0 5px;
+        }
+
+        /* --- STATS GRID --- */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+
+        .stat-card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border: 1px solid #eee;
+        }
+
+        .stat-number {
+            display: block;
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary-blue);
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--light-text);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        /* --- VIRAL CASE STUDY (The Receipts) --- */
+        .case-study {
+            background: #1a1a1a; /* Dark mode card for contrast */
+            color: white;
+            padding: 30px;
+            border-radius: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .case-study h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+
+        .case-study h3 span {
+            color: var(--sparkle-yellow);
+        }
+
+        .viral-metrics {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .metric {
+            flex: 1;
+            min-width: 100px;
+        }
+
+        .metric strong {
+            display: block;
+            font-size: 1.8rem;
+            color: var(--bg-color);
+        }
+        
+        .metric span {
+            font-size: 0.85rem;
+            opacity: 0.8;
+        }
+
+        /* --- SERVICES & RATES --- */
+        .services-list {
+            list-style: none;
+        }
+
+        .service-item {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 12px;
+            border-left: 5px solid var(--primary-blue);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .service-name {
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        /* --- CONTACT BUTTON --- */
+        .cta-container {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .cta-btn {
+            background-color: var(--primary-blue);
+            color: white;
+            text-decoration: none;
+            padding: 18px 40px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: inline-block;
+            box-shadow: 0 10px 20px rgba(0, 149, 246, 0.3);
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(0, 149, 246, 0.4);
+        }
+
+        .email-link {
+            display: block;
+            margin-top: 15px;
+            color: var(--light-text);
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        /* --- SPARKLES DECORATION --- */
+        .sparkle {
+            position: absolute;
+            color: var(--sparkle-yellow);
+            font-size: 1.5rem;
+        }
+
+        /* Mobile adjustments */
+        @media (max-width: 600px) {
+            h1 { font-size: 2.2rem; }
+            .viral-metrics { flex-direction: column; }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <img src="https://via.placeholder.com/150" alt="Simran" class="profile-pic">
+            <h1>Simran ✨</h1>
+            <p class="tagline">Bridging the gap between <span class="highlight">Student Life</span> & <span class="highlight">AI Tools</span>.</p>
+            <div style="margin-top: 15px;">
+                <span class="badge">💻 3rd Year AI & DS Engineering</span>
+                <span class="badge">🚀 Productivity</span>
+            </div>
+        </header>
+
+        <section class="section">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-number">6.7K+</span>
+                    <span class="stat-label">Followers</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">1.6M+</span>
+                    <span class="stat-label">Monthly Reach</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">18-24</span>
+                    <span class="stat-label">Top Age Range</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 style="margin-bottom: 15px;">Viral Case Study 📈</h2>
+            <div class="case-study">
+                <span class="sparkle" style="top: 10px; right: 10px;">✨</span>
+                <h3>"How I Study" Reel Performance</h3>
+                <p style="margin-bottom: 20px; opacity: 0.9;">My content drives high intent. Look at the save count—students don't just watch, they take action.</p>
+                
+                <div class="viral-metrics">
+                    <div class="metric">
+                        <strong>2.03M</strong>
+                        <span>Views</span>
+                    </div>
+                    <div class="metric">
+                        <strong>190K</strong>
+                        <span>Interactions</span>
+                    </div>
+                    <div class="metric" style="color: var(--sparkle-yellow);">
+                        <strong style="color: var(--sparkle-yellow);">58.5K</strong>
+                        <span>Saves 💾</span>
+                    </div>
+                    <div class="metric">
+                        <strong>67.8K</strong>
+                        <span>Shares</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 style="margin-bottom: 15px;">About Me</h2>
+            <p style="font-size: 1.1rem; color: #444;">
+                Hi, I'm Simran! 👋 <br><br>
+                I am an engineering student specializing in AI & Data Science. I know firsthand how overwhelming tech and studies can be. 
+                <br><br>
+                My content focuses on <strong>"Smarter Study"</strong>—using AI tools, Notion, and productivity hacks to help students get their lives back. I have a highly engaged Gen Z audience who trusts my recommendations for apps, tech, and study gear.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2 style="margin-bottom: 15px;">Collaboration Menu</h2>
+            <ul class="services-list">
+                <li class="service-item">
+                    <span class="service-name">📱 Dedicated Reel (30-60s)</span>
+                    <span>Starting at $--</span> </li>
+                <li class="service-item">
+                    <span class="service-name">⚡ Story Integration (3 Frames)</span>
+                    <span>Starting at $--</span>
+                </li>
+                <li class="service-item">
+                    <span class="service-name">🤝 App Review / Tutorial</span>
+                    <span>Starting at $--</span>
+                </li>
+            </ul>
+        </section>
+
+        <div class="cta-container" style="margin-bottom: 80px;">
+            <a href="mailto:simmraannsinghh@gmail.com" class="cta-btn">Work With Me 📩</a>
+            <a href="mailto:simmraannsinghh@gmail.com" class="email-link">simmraannsinghh@gmail.com</a>
+            <p style="margin-top: 20px; font-size: 0.8rem; color: #999;">@simraann_ Media Kit © 2025</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
